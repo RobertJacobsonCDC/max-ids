@@ -1,0 +1,9 @@
+[package]
+name = "max-ids"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+indicatif = "0.17"
+memchr = "2.7"
+walkdir = "2.5"
