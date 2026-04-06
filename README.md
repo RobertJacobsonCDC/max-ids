@@ -2,6 +2,15 @@
 
 This is a quick and dirty Rust "script" to scan through all CSV files and collect statistics about discovered home, school, and work IDs. (The Python variant was too slow.) The point is to determine the maximum "within-tract sequential ID" values that occur in the synthetic population dataset. I also recorded the min and max length of the entire code itself as a sanity check. It appears the string is increased by a single digit to accommodate sequential IDs that don't fit in the reserved number of digits.
 
+Execute with:
+
+```bash
+cargo run --release -- ../ASPR_Synthetic_Population
+```
+
+where `../ASPR_Synthetic_Population` is the path to the root of the dataset.
+
+
 Output:
 
 ```
